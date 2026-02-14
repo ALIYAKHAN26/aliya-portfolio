@@ -1,0 +1,24 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-13T11:18:45.138Z",
+  "summary": "REQ-15, REQ-16, and REQ-17 appear largely implemented: the navbar logo is removed while keeping the specified nav items and smooth-scroll behavior; project cards no longer render images and only show title/description/tech tags/GitHub button; the Hero name is enlarged and bold. However, the Hero name styling adds a new underline/border effect that goes beyond the requested typography-only change.",
+  "missing_requirements": [],
+  "hallucinated_features": [
+    {
+      "description": "Added a decorative underline/border under the Hero name (\"Aliya Khan\") via a nested <span> with `border-b-2 border-primary` (a new visual effect beyond increasing size and boldness).",
+      "reason": "REQ-17 explicitly asks for only size/typography prominence adjustments and no new visual effects/graphics; adding an underline/border is an additional effect not requested.",
+      "evidence": [
+        "frontend/src/components/Hero.jsx"
+      ]
+    }
+  ],
+  "confidence": 0.74,
+  "changed_files": [
+    "frontend-file-summaries.txt",
+    "frontend/src/components/Header.jsx",
+    "frontend/src/components/Hero.jsx",
+    "frontend/src/components/Projects.jsx",
+    "project_state.json"
+  ]
+}

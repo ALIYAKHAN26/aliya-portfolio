@@ -1,0 +1,62 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-remove-the-dev-logo-text-from-the-top-navbar-completely-leaving-only-the-nav-items-home-about-skills-projects-certifications-contact-plus-the-existing-theme-toggle-do-not-change-the-navbar-layout-spacing-colors-animations-or-structure-beyond-removing-the-logo-element",
+      "featureTitle": "Remove the \"<Dev />\" logo/text from the top navbar completely, leaving only the nav items Home, About, Skills, Projects, Certifications, Contact, plus the existing Theme Toggle; do not change the navbar layout, spacing, colors, animations, or structure beyond removing the logo element.",
+      "files": [
+        "frontend/src/components/Header.jsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "blob-storage@4.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-15"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-in-the-projects-section-project-cards-remove-all-project-images-completely-while-maintaining-the-same-overall-card-layout-spacing-and-hover-effects-each-project-card-must-display-only-project-title-description-tech-stack-tags-and-a-github-button-do-not-show-any-image-area-or-live-demo-button",
+      "featureTitle": "In the Projects section project cards, remove all project images completely while maintaining the same overall card layout, spacing, and hover effects; each project card must display only: Project Title, Description, Tech Stack tags, and a GitHub button (do not show any image area or \"Live Demo\" button).",
+      "files": [
+        "frontend/src/components/Projects.jsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "blob-storage@4.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-16"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-in-the-hero-section-increase-the-size-of-the-name-text-aliya-khan-so-it-is-noticeably-larger-and-more-prominent-and-ensure-it-uses-a-bold-font-weight-keep-the-hero-alignment-unchanged-and-keep-the-styling-clean-professional-without-adding-any-new-effects",
+      "featureTitle": "In the Hero section, increase the size of the name text \"Aliya Khan\" so it is noticeably larger and more prominent, and ensure it uses a bold font weight; keep the hero alignment unchanged and keep the styling clean/professional without adding any new effects.",
+      "files": [
+        "frontend/src/components/Hero.jsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "blob-storage@4.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-17"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

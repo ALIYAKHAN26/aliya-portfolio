@@ -1,0 +1,61 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-13T11:18:45.141Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 3,
+    "implemented": 3,
+    "items": [
+      {
+        "id": "REQ-15",
+        "summary": "Remove the \"<Dev />\" logo/text from the top navbar completely, leaving only the nav items Home, About, Skills, Projects, Certifications, Contact, plus the existing Theme Toggle; do not change the navbar layout, spacing, colors, animations, or structure beyond removing the logo element.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/Header.jsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/Header.jsx"
+        ]
+      },
+      {
+        "id": "REQ-16",
+        "summary": "In the Projects section project cards, remove all project images completely while maintaining the same overall card layout, spacing, and hover effects; each project card must display only: Project Title, Description, Tech Stack tags, and a GitHub button (do not show any image area or \"Live Demo\" button).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/Projects.jsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/Projects.jsx"
+        ]
+      },
+      {
+        "id": "REQ-17",
+        "summary": "In the Hero section, increase the size of the name text \"Aliya Khan\" so it is noticeably larger and more prominent, and ensure it uses a bold font weight; keep the hero alignment unchanged and keep the styling clean/professional without adding any new effects.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/Hero.jsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/Hero.jsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/components/Header.jsx",
+    "frontend/src/components/Hero.jsx",
+    "frontend/src/components/Projects.jsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

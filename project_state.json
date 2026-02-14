@@ -1,0 +1,202 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 7,
+  "summary": "Portfolio site update: keep existing UI/animations/layout/theme intact while replacing demo content with Aliya Khan’s real info; remove Experience tab; update Certifications as clean cards; additionally remove the \"<Dev />\" logo/text from the navbar (navbar should only show Home/About/Skills/Projects/Certifications/Contact/Theme Toggle), remove all project images from project cards (keep title/description/tech tags/GitHub button with same card layout/hover), and make the Hero name \"Aliya Khan\" noticeably larger and bold without changing alignment or adding effects.",
+  "architectural_notes": [
+    "Do not change existing UI layout, structure, spacing, animations, or theme toggle; content-only updates.",
+    "Do not add fake experience; keep the design minimal and professional.",
+    "Certifications must be displayed in a clean card format.",
+    "Hero section refinements only: keep overall UI/layout/theme unchanged; allow only subtle typography/spacing/button styling updates and smooth opacity-only fade-in (no graphics/gradients/flashy animations).",
+    "Navbar must not display the \"<Dev />\" logo/text; navbar should contain only Home/About/Skills/Projects/Certifications/Contact and the Theme Toggle.",
+    "Projects cards must not include any images; keep existing card layout/spacing/hover and show only title, description, tech tags, and GitHub button.",
+    "Hero name line \"Aliya Khan\" should be noticeably larger and bold, with alignment unchanged and no extra effects."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-keep-the-existing-ui-design-exactly-the-same-layout-spacing-structure-animations-and-theme-toggle-behavior-while-replacing-only-demo-placeholder-content-text-links-with-the-provided-real-information-for-aliya-khan",
+      "title": "Keep the existing UI design exactly the same (layout, spacing, structure, animations, and theme toggle behavior) while replacing only demo/placeholder content text/links with the provided real information for Aliya Khan.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-navbar-to-match-the-provided-items-keep-the-logo-text-dev-include-home-about-skills-projects-certifications-contact-and-keep-the-theme-toggle-remove-the-experience-tab-completely-ensure-smooth-scroll-navigation-targets-the-correct-section-ids",
+      "title": "Update the Navbar to match the provided items: keep the logo text \"<Dev />\", include Home, About, Skills, Projects, Certifications, Contact, and keep the Theme Toggle; remove the Experience tab completely; ensure smooth-scroll navigation targets the correct section IDs.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-hero-section-content-to-greeting-hi-i-m-aliya-khan-title-full-stack-mern-developer-description-building-secure-and-responsive-web-applications-using-mongodb-express-react-and-node-js-focused-on-developing-authentication-systems-rest-apis-and-clean-user-interfaces-keep-buttons-as-view-projects-and-contact-me-with-existing-behavior",
+      "title": "Update the Hero section content to: greeting \"Hi, I’m Aliya Khan\"; title \"Full Stack MERN Developer\"; description \"Building secure and responsive web applications using MongoDB, Express, React, and Node.js. Focused on developing authentication systems, REST APIs, and clean user interfaces.\" Keep buttons as \"View Projects\" and \"Contact Me\" with existing behavior.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-about-section-text-to-exactly-match-the-provided-three-paragraph-description-for-aliya-khan-removing-any-fake-experience-claims-e-g-remove-over-5-years-phrasing-and-ensuring-no-new-experience-details-are-added",
+      "title": "Update the About section text to exactly match the provided three-paragraph description for Aliya Khan, removing any fake experience claims (e.g., remove \"over 5 years\" phrasing) and ensuring no new experience details are added.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-skills-section-to-use-the-provided-categories-and-percentages-frontend-react-90-javascript-90-html5-95-css3-85-bootstrap-80-backend-node-js-80-express-80-fastapi-75-database-mongodb-85-mysql-75-tools-git-85-github-90-netlify-80-github-copilot-80-keep-the-existing-skill-card-progress-bar-ui-and-animations",
+      "title": "Update the Skills section to use the provided categories and percentages: Frontend (React 90, JavaScript 90, HTML5 95, CSS3 85, Bootstrap 80); Backend (Node.js 80, Express 80, FastAPI 75); Database (MongoDB 85, MySQL 75); Tools (Git 85, GitHub 90, Netlify 80, GitHub Copilot 80). Keep the existing skill-card/progress-bar UI and animations.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-projects-section-to-show-exactly-two-projects-with-the-provided-titles-and-bullet-points-1-authdrive-mern-authentication-system-with-bullets-secure-login-registration-protected-routes-mongodb-integration-jwt-authentication-2-student-activity-management-system-fastapi-with-bullets-backend-api-validation-duplicate-prevention-dynamic-participant-management-each-project-must-present-a-github-button-do-not-add-any-additional-projects",
+      "title": "Update the Projects section to show exactly two projects with the provided titles and bullet points: (1) \"AuthDrive – MERN Authentication System\" with bullets \"Secure login & registration\", \"Protected routes\", \"MongoDB integration\", \"JWT authentication\"; (2) \"Student Activity Management System (FastAPI)\" with bullets \"Backend API validation\", \"Duplicate prevention\", \"Dynamic participant management\". Each project must present a \"GitHub\" button. Do not add any additional projects.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-the-experience-section-from-the-page-flow-do-not-render-the-experience-section-and-replace-it-with-a-certifications-section-that-preserves-the-site-s-existing-section-styling-patterns-set-the-section-id-to-certifications-for-navigation-present-certifications-in-a-clean-card-format-containing-the-exact-provided-certification-text-content",
+      "title": "Remove the Experience section from the page flow (do not render the Experience section) and replace it with a Certifications section that preserves the site’s existing section styling patterns; set the section id to \"certifications\" for navigation. Present certifications in a clean card format containing the exact provided certification text content.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-contact-section-content-to-the-provided-real-information-email-aliyakhan996043-gmail-com-location-nagpur-india-github-link-https-github-com-aliyakhan26-linkedin-link-https-www-linkedin-com-in-aliya-khan-2b7543367-keep-the-existing-contact-form-ui-validation-animations-unchanged",
+      "title": "Update the Contact section content to the provided real information: Email \"aliyakhan996043@gmail.com\"; Location \"Nagpur, India\"; GitHub link \"https://github.com/ALIYAKHAN26\"; LinkedIn link \"https://www.linkedin.com/in/aliya-khan-2b7543367\". Keep the existing contact form UI/validation/animations unchanged.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-footer-text-to-exactly-2025-aliya-khan-built-with-react-tailwind-css-while-keeping-the-existing-footer-styling-and-layout-minimal-and-professional",
+      "title": "Update the Footer text to exactly: \"© 2025 Aliya Khan. Built with React & Tailwind CSS.\" while keeping the existing footer styling and layout minimal and professional.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-only-the-hero-section-frontend-src-components-hero-jsx-to-present-the-name-aliya-khan-as-the-premium-focal-line-large-bold-typography-slight-letter-spacing-and-a-very-subtle-thin-bottom-border-underline-using-the-existing-accent-primary-color-keep-the-overall-hero-layout-structure-alignment-and-theme-unchanged-no-redesign",
+      "title": "Update only the Hero section (frontend/src/components/Hero.jsx) to present the name \"Aliya Khan\" as the premium focal line: large bold typography, slight letter spacing, and a very subtle thin bottom-border underline using the existing accent/primary color. Keep the overall Hero layout structure, alignment, and theme unchanged (no redesign).",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-adjust-spacing-within-the-hero-content-only-to-feel-airier-and-more-elegant-by-increasing-vertical-spacing-between-the-name-line-the-title-line-and-the-description-paragraph-without-changing-the-overall-page-layout-section-structure-or-theme",
+      "title": "Adjust spacing within the Hero content only to feel airier and more elegant by increasing vertical spacing between the name line, the title line, and the description paragraph, without changing the overall page layout, section structure, or theme.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-enhance-only-the-two-hero-cta-buttons-view-projects-and-contact-me-styling-via-classname-overrides-do-not-edit-shadcn-ui-source-files-primary-view-projects-should-use-a-solid-accent-primary-fill-with-a-soft-hover-darkening-and-smooth-transition-secondary-contact-me-should-remain-outline-style-with-a-subtle-hover-background-fill-and-smooth-transition-keep-existing-button-labels-and-click-scroll-behavior-unchanged",
+      "title": "Enhance only the two Hero CTA buttons (\"View Projects\" and \"Contact Me\") styling via className overrides (do not edit shadcn/ui source files): Primary \"View Projects\" should use a solid accent/primary fill with a soft hover darkening and smooth transition; Secondary \"Contact Me\" should remain outline style with a subtle hover background fill and smooth transition. Keep existing button labels and click/scroll behavior unchanged.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-very-subtle-hero-page-load-animation-that-is-opacity-only-no-bounce-no-slide-no-translate-implement-as-a-new-utility-animation-e-g-in-frontend-src-index-css-and-apply-it-to-the-hero-s-content-wrapper-so-the-initial-render-gently-fades-in-do-not-change-existing-global-animations-used-elsewhere",
+      "title": "Add a very subtle Hero page-load animation that is opacity-only (no bounce, no slide, no translate). Implement as a new utility animation (e.g., in frontend/src/index.css) and apply it to the Hero’s content wrapper so the initial render gently fades in. Do not change existing global animations used elsewhere.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-the-hero-section-s-overall-feel-remains-clean-corporate-modern-professional-and-recruiter-friendly-by-avoiding-any-new-graphics-shapes-gradients-or-flashy-animations-as-part-of-these-refinements-only-the-requested-typography-spacing-button-opacity-fade-adjustments-are-allowed",
+      "title": "Ensure the Hero section’s overall feel remains clean, corporate, modern, professional, and recruiter-friendly by avoiding any new graphics, shapes, gradients, or flashy animations as part of these refinements; only the requested typography/spacing/button/opacity-fade adjustments are allowed.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-the-dev-logo-text-from-the-top-navbar-completely-leaving-only-the-nav-items-home-about-skills-projects-certifications-contact-plus-the-existing-theme-toggle-do-not-change-the-navbar-layout-spacing-colors-animations-or-structure-beyond-removing-the-logo-element",
+      "title": "Remove the \"<Dev />\" logo/text from the top navbar completely, leaving only the nav items Home, About, Skills, Projects, Certifications, Contact, plus the existing Theme Toggle; do not change the navbar layout, spacing, colors, animations, or structure beyond removing the logo element.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-in-the-projects-section-project-cards-remove-all-project-images-completely-while-maintaining-the-same-overall-card-layout-spacing-and-hover-effects-each-project-card-must-display-only-project-title-description-tech-stack-tags-and-a-github-button-do-not-show-any-image-area-or-live-demo-button",
+      "title": "In the Projects section project cards, remove all project images completely while maintaining the same overall card layout, spacing, and hover effects; each project card must display only: Project Title, Description, Tech Stack tags, and a GitHub button (do not show any image area or \"Live Demo\" button).",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-in-the-hero-section-increase-the-size-of-the-name-text-aliya-khan-so-it-is-noticeably-larger-and-more-prominent-and-ensure-it-uses-a-bold-font-weight-keep-the-hero-alignment-unchanged-and-keep-the-styling-clean-professional-without-adding-any-new-effects",
+      "title": "In the Hero section, increase the size of the name text \"Aliya Khan\" so it is noticeably larger and more prominent, and ensure it uses a bold font weight; keep the hero alignment unchanged and keep the styling clean/professional without adding any new effects.",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Replace demo content across navbar/hero/about/skills/projects/contact/footer with provided Aliya Khan information while keeping existing UI design unchanged",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Remove the Experience tab from the navbar (and related section if present)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Update Certifications section with provided certifications and present them in a clean card format",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Refine Hero section styling only: premium name typography with subtle underline, increase vertical spacing, enhance primary/secondary button styles, and add subtle fade-in (opacity) on page load; keep layout/theme minimal with no flashy effects",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Remove the \"<Dev />\" logo/text from the navbar; keep only Home/About/Skills/Projects/Certifications/Contact and the Theme Toggle",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Remove all project images from the Projects section cards while keeping the same card layout/spacing/hover; retain only title, description, tech stack tags, and GitHub button",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Increase the Hero name \"Aliya Khan\" size to be noticeably larger and more prominent with bold font weight; keep alignment and avoid extra effects",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Update portfolio content for Aliya Khan; remove Experience; add Certifications section (UI unchanged)",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

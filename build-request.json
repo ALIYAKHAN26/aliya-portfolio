@@ -1,0 +1,78 @@
+{
+  "kind": "build_request",
+  "title": "Remove navbar logo, remove project images, and enlarge Hero name (no redesign)",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-15",
+      "text": "Remove the \"<Dev />\" logo/text from the top navbar completely, leaving only the nav items Home, About, Skills, Projects, Certifications, Contact, plus the existing Theme Toggle; do not change the navbar layout, spacing, colors, animations, or structure beyond removing the logo element.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Remove the \"<Dev />\" logo/text from the top navbar completely.\nKeep the navbar clean with only:\nHome | About | Skills | Projects | Certifications | Contact | Toggle Theme"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The \"<Dev />\" text/logo is not rendered anywhere in the header on desktop or mobile.",
+        "Navbar still renders exactly these items: Home, About, Skills, Projects, Certifications, Contact, and the Theme Toggle.",
+        "Smooth-scroll behavior for all nav items still targets the same section IDs as before.",
+        "No other header styling/layout/spacing/animations/colors are changed (aside from the removed logo element)."
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "text": "In the Projects section project cards, remove all project images completely while maintaining the same overall card layout, spacing, and hover effects; each project card must display only: Project Title, Description, Tech Stack tags, and a GitHub button (do not show any image area or \"Live Demo\" button).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "In the Projects section:\nRemove all project images completely.\nKeep only:\n- Project Title\n- Description\n- Tech Stack tags\n- GitHub button\n\nMaintain the same card layout, spacing, and hover effects.\nJust remove the image section from each project card."
+        ]
+      },
+      "acceptanceCriteria": [
+        "No <img> (or image container/placeholder area) is rendered in any project card; the image section is removed rather than hidden.",
+        "Project cards still use the same grid, spacing, and existing hover effects (e.g., border/hover transitions) as before.",
+        "Each project card shows exactly: title, description, tech stack badges/tags, and a GitHub button.",
+        "No \"Live Demo\" button is rendered, even if a liveLink exists in data."
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "text": "In the Hero section, increase the size of the name text \"Aliya Khan\" so it is noticeably larger and more prominent, and ensure it uses a bold font weight; keep the hero alignment unchanged and keep the styling clean/professional without adding any new effects.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "In the Hero Section:\nIncrease the size of the name \"Aliya Khan\".\nMake it noticeably larger and more prominent.\nUse a bold font weight.\nKeep it clean and professional (no extra effects).\nDo not change alignment."
+        ]
+      },
+      "acceptanceCriteria": [
+        "The rendered \"Aliya Khan\" name in the Hero is visibly larger than in the current version across responsive breakpoints.",
+        "The name uses a bold font weight.",
+        "Hero text alignment remains unchanged (still centered as currently implemented).",
+        "No new visual effects/animations/graphics are added as part of this change (only size/typography prominence is adjusted)."
+      ]
+    }
+  ],
+  "constraints": [
+    "Keep the entire existing design exactly the same; do not change layout, spacing, animations, colors, or structure except for the explicitly requested edits.",
+    "Do not edit any files under frontend/src/components/ui (shadcn UI sources are read-only).",
+    "Frontend must remain React + TypeScript-compatible project conventions; keep existing section IDs and smooth-scroll behavior intact."
+  ],
+  "nonGoals": [
+    "Do not redesign any section or introduce new visual themes, gradients, shapes, or animation styles beyond what already exists.",
+    "Do not add or remove projects or change project text content beyond removing the image area and suppressing any non-GitHub CTA.",
+    "No backend changes or new APIs."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

@@ -1,0 +1,213 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.625rem;
+        
+        /* Light mode - Premium blue/purple palette */
+        --background: 0.99 0.005 250;
+        --foreground: 0.15 0.02 250;
+        --card: 1 0 0;
+        --card-foreground: 0.15 0.02 250;
+        --popover: 1 0 0;
+        --popover-foreground: 0.15 0.02 250;
+        --primary: 0.55 0.18 260;
+        --primary-foreground: 0.99 0 0;
+        --secondary: 0.96 0.01 250;
+        --secondary-foreground: 0.15 0.02 250;
+        --muted: 0.96 0.01 250;
+        --muted-foreground: 0.50 0.02 250;
+        --accent: 0.94 0.02 260;
+        --accent-foreground: 0.15 0.02 250;
+        --destructive: 0.577 0.245 27.325;
+        --destructive-foreground: 0.99 0 0;
+        --border: 0.92 0.01 250;
+        --input: 0.92 0.01 250;
+        --ring: 0.55 0.18 260;
+        --chart-1: 0.60 0.20 280;
+        --chart-2: 0.65 0.18 200;
+        --chart-3: 0.55 0.15 320;
+        --chart-4: 0.70 0.22 160;
+        --chart-5: 0.60 0.18 340;
+    }
+
+    .dark {
+        /* Dark mode - Deep blue/purple with high contrast */
+        --background: 0.12 0.02 250;
+        --foreground: 0.98 0.005 250;
+        --card: 0.16 0.02 250;
+        --card-foreground: 0.98 0.005 250;
+        --popover: 0.18 0.02 250;
+        --popover-foreground: 0.98 0.005 250;
+        --primary: 0.65 0.20 260;
+        --primary-foreground: 0.12 0.02 250;
+        --secondary: 0.20 0.02 250;
+        --secondary-foreground: 0.98 0.005 250;
+        --muted: 0.22 0.02 250;
+        --muted-foreground: 0.65 0.01 250;
+        --accent: 0.28 0.03 260;
+        --accent-foreground: 0.98 0.005 250;
+        --destructive: 0.60 0.22 25;
+        --destructive-foreground: 0.98 0 0;
+        --border: 0.25 0.02 250;
+        --input: 0.25 0.02 250;
+        --ring: 0.65 0.20 260;
+        --chart-1: 0.65 0.22 280;
+        --chart-2: 0.70 0.20 200;
+        --chart-3: 0.60 0.18 320;
+        --chart-4: 0.75 0.24 160;
+        --chart-5: 0.65 0.20 340;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+
+    /* Smooth scrolling */
+    html {
+        scroll-behavior: smooth;
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+        width: 10px;
+    }
+
+    ::-webkit-scrollbar-track {
+        @apply bg-background;
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background: oklch(var(--muted-foreground) / 0.3);
+        border-radius: 9999px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+        background: oklch(var(--muted-foreground) / 0.5);
+    }
+}
+
+/* Custom animations */
+@layer utilities {
+    @keyframes slide-down {
+        from {
+            transform: translateY(-100%);
+            opacity: 0;
+        }
+        to {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    }
+
+    @keyframes fade-in {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @keyframes fade-in-hero {
+        from {
+            opacity: 0;
+        }
+        to {
+            opacity: 1;
+        }
+    }
+
+    @keyframes pulse-slow {
+        0%, 100% {
+            opacity: 0.3;
+            transform: scale(1);
+        }
+        50% {
+            opacity: 0.5;
+            transform: scale(1.2);
+        }
+    }
+
+    @keyframes pulse-slower {
+        0%, 100% {
+            opacity: 0.3;
+            transform: scale(1.2);
+        }
+        50% {
+            opacity: 0.5;
+            transform: scale(1);
+        }
+    }
+
+    @keyframes bounce-slow {
+        0%, 100% {
+            transform: translateY(0);
+        }
+        50% {
+            transform: translateY(-10px);
+        }
+    }
+
+    @keyframes scroll-indicator {
+        0%, 100% {
+            transform: translateY(0);
+        }
+        50% {
+            transform: translateY(12px);
+        }
+    }
+
+    .animate-slide-down {
+        animation: slide-down 0.5s ease-out;
+    }
+
+    .animate-fade-in {
+        animation: fade-in 0.5s ease-out;
+    }
+
+    .animate-fade-in-hero {
+        animation: fade-in-hero 0.8s ease-out;
+    }
+
+    .animate-fade-in-delay-1 {
+        animation: fade-in 0.5s ease-out 0.1s both;
+    }
+
+    .animate-fade-in-delay-2 {
+        animation: fade-in 0.5s ease-out 0.2s both;
+    }
+
+    .animate-fade-in-delay-3 {
+        animation: fade-in 0.5s ease-out 0.3s both;
+    }
+
+    .animate-fade-in-delay-4 {
+        animation: fade-in 0.5s ease-out 0.5s both;
+    }
+
+    .animate-pulse-slow {
+        animation: pulse-slow 8s ease-in-out infinite;
+    }
+
+    .animate-pulse-slower {
+        animation: pulse-slower 10s ease-in-out infinite;
+    }
+
+    .animate-bounce-slow {
+        animation: bounce-slow 2s ease-in-out infinite;
+    }
+
+    .animate-scroll-indicator {
+        animation: scroll-indicator 2s ease-in-out infinite;
+    }
+}

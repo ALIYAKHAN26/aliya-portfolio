@@ -1,0 +1,58 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Minimal UI edits: remove navbar logo, remove project images/CTA, enlarge Hero name",
+  "requirements": [
+    {
+      "id": "REQ-15",
+      "summary": "Remove the \"<Dev />\" logo/text from the navbar while preserving existing nav items, smooth-scroll behavior, and styling.",
+      "acceptanceCriteria": [
+        "The \"<Dev />\" text/logo is not rendered anywhere in the header on desktop or mobile.",
+        "Navbar still renders exactly these items: Home, About, Skills, Projects, Certifications, Contact, and the Theme Toggle.",
+        "Smooth-scroll behavior for all nav items still targets the same section IDs as before.",
+        "No other header styling/layout/spacing/animations/colors are changed (aside from the removed logo element)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Header.jsx",
+          "operation": "modify",
+          "description": "Remove the logo/link element that renders \"<Dev />\" (and only that element), leaving the existing desktop/mobile nav items and theme toggle unchanged; ensure smooth-scroll handlers and section href targets remain intact."
+        }
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "summary": "Remove project images and suppress any non-GitHub CTA from project cards while keeping the existing card/grid layout and hover effects.",
+      "acceptanceCriteria": [
+        "No <img> (or image container/placeholder area) is rendered in any project card; the image section is removed rather than hidden.",
+        "Project cards still use the same grid, spacing, and existing hover effects (e.g., border/hover transitions) as before.",
+        "Each project card shows exactly: title, description, tech stack badges/tags, and a GitHub button.",
+        "No \"Live Demo\" button is rendered, even if a liveLink exists in data."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Projects.jsx",
+          "operation": "modify",
+          "description": "Remove the CardHeader/image block entirely (including any image overlay container) so no image-related markup is rendered; remove the Live Demo button rendering (and related icon import) regardless of liveLink presence, keeping the existing Card, grid, spacing classes, and hover/border transitions intact."
+        }
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "summary": "Increase the prominence of the Hero name \"Aliya Khan\" by enlarging it across breakpoints and ensuring bold typography without changing alignment or adding new effects.",
+      "acceptanceCriteria": [
+        "The rendered \"Aliya Khan\" name in the Hero is visibly larger than in the current version across responsive breakpoints.",
+        "The name uses a bold font weight.",
+        "Hero text alignment remains unchanged (still centered as currently implemented).",
+        "No new visual effects/animations/graphics are added as part of this change (only size/typography prominence is adjusted)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Hero.jsx",
+          "operation": "modify",
+          "description": "Adjust only the Tailwind typography classes for the name heading so \"Aliya Khan\" renders at a noticeably larger font-size across responsive breakpoints and uses a bold weight; keep the existing centered alignment and do not introduce any new effects/animations."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "AuthDrive – MERN Authentication System",
+    "description": "Secure login & registration with protected routes, MongoDB integration, and JWT authentication for robust user management.",
+    "image": "/assets/generated/project-ecommerce.dim_800x600.jpg",
+    "techStack": ["React", "Node.js", "MongoDB", "Express", "JWT"],
+    "liveLink": "",
+    "githubLink": "https://github.com"
+  },
+  {
+    "id": 2,
+    "title": "Student Activity Management System (FastAPI)",
+    "description": "Backend API validation with duplicate prevention and dynamic participant management for efficient student activity tracking.",
+    "image": "/assets/generated/project-task-manager.dim_800x600.jpg",
+    "techStack": ["FastAPI", "Python", "MongoDB", "REST API"],
+    "liveLink": "",
+    "githubLink": "https://github.com"
+  }
+]
